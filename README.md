@@ -22,7 +22,7 @@ The big test was Van Gogh's *The Starry Night* on a 1,524 x 1,829 mm sheet, in N
 | Standard hand-eye calibration, checked against the paint | 7.8 mm off |
 | Finding the sheet again after a person moves it | 0.16 to 0.81 mm |
 
-Before that, I painted 1,224 short strokes and used them to train a U-Net in PyTorch that finds new paint from a before and an after photo. It agreed with my image-processing code at 0.978 IoU on a later session it wasn't trained on. The labels come from that code, not from people, so the number shows how well the network copies it.
+Before that, I painted 1,224 short strokes. I used 921 of them to train and test a U-Net in PyTorch that finds new paint from a before and an after photo. It agreed with my image-processing code at 0.978 IoU on a later session it wasn't trained on. The labels come from that code, not from people, so the number shows how well the network copies it.
 
 ![Before, after, and the new paint the camera found](images/strokes.jpg)
 
